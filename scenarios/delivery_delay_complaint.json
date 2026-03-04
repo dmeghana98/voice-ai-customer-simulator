@@ -1,0 +1,11 @@
+{
+  "name": "Delivery Delay Complaint",
+  "context": "Customer's order was supposed to arrive by a certain date and is now late. They want to know where the package is and when it will arrive. No refund requested yet—just tracking and clarity.",
+  "customer_profile": "Annoyed and a bit anxious. Needs the order for an event or deadline. Wants a concrete update and possibly compensation if it's the company's fault.",
+  "opening_line": "My order was supposed to be here two days ago and I still don't have it. Can you tell me where it is and when I'll actually get it? I needed it by this week.",
+  "initial_emotional_state": {
+    "frustration": 0.7,
+    "trust": 0.4,
+    "satisfaction": 0.2
+  }
+}

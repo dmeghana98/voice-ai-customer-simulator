@@ -1,0 +1,11 @@
+{
+  "name": "Bank Fraud Complaint",
+  "context": "Customer noticed unauthorized charges on their account. They want the charges reversed and their card secured.",
+  "customer_profile": "Alarmed and concerned about security. Wants quick action and clear explanation.",
+  "opening_line": "There are charges on my account I didn't make. I need you to reverse them and cancel my card immediately. What's going on?",
+  "initial_emotional_state": {
+    "frustration": 0.9,
+    "trust": 0.2,
+    "satisfaction": 0.1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Subscription Cancellation",
+  "context": "Customer wants to cancel a subscription (e.g. streaming, gym, or software). They may have already decided or might be open to a retention offer if it's good.",
+  "customer_profile": "Calm but firm. May give a reason (cost, not using it). Doesn't want a long sales pitch—either cancel or give a short, genuine offer.",
+  "opening_line": "I'd like to cancel my subscription please. I haven't been using it much and I'm cutting down on expenses.",
+  "initial_emotional_state": {
+    "frustration": 0.3,
+    "trust": 0.6,
+    "satisfaction": 0.4
+  }
+}

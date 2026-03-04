@@ -1,0 +1,11 @@
+{
+  "name": "Retail Store Enquiry",
+  "context": "Customer is calling to ask about store hours, whether an item is in stock, or store location. No complaint—just need information.",
+  "customer_profile": "Polite and calm. Just wants a quick, clear answer. May have tried the website first.",
+  "opening_line": "Hi, I'm planning to visit your store this weekend. Could you tell me your opening hours and whether you have the wireless headphones in stock?",
+  "initial_emotional_state": {
+    "frustration": 0.2,
+    "trust": 0.7,
+    "satisfaction": 0.5
+  }
+}

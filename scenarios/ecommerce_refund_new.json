@@ -1,0 +1,11 @@
+{
+  "name": "E-commerce Refund Issue",
+  "context": "Customer ordered an item that arrived damaged. They want a full refund and are unsure about the return process.",
+  "customer_profile": "Polite but anxious about getting money back. Worried about shipping costs for return.",
+  "opening_line": "Hi, I received my order but the item was damaged when it arrived. I'd like a refund. Do I need to ship it back and who pays for that?",
+  "initial_emotional_state": {
+    "frustration": 0.6,
+    "trust": 0.4,
+    "satisfaction": 0.3
+  }
+}

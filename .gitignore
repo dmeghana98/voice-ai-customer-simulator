@@ -1,0 +1,9 @@
+.env
+*.db
+__pycache__/
+*.pyc
+*.wav
+venv/
+.venv/
+*.mp3
+*.sqlite

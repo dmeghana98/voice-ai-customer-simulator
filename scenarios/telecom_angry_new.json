@@ -2,7 +2,7 @@
   "name": "Angry Telecom Customer",
   "context": "Customer has had repeated billing errors and dropped calls. They are threatening to switch providers.",
   "customer_profile": "Frustrated, short-tempered, has been transferred multiple times. Wants a credit and assurance it won't happen again.",
-  "opening_line": "I've had it! This is the third time I've been overcharged and my calls keep dropping. I want a credit and I want to know what you're going to do to fix this.",
+  "opening_line": "Listen, I’ve been dealing with this for a while now and I’m really frustrated. This is the third time I’ve been overcharged and my calls keep dropping. I want a credit and I need to know what you’re going to do to fix this, or I’ll have to switch providers.",
   "initial_emotional_state": {
     "frustration": 0.9,
     "trust": 0.2,

@@ -2,7 +2,7 @@
   "name": "Insurance Claim Status Enquiry",
   "context": "Customer submitted an insurance claim and is calling to check the status. They want a clear update, not necessarily complaining.",
   "customer_profile": "Patient but wants clarity. May be anxious about money or coverage. Appreciates clear timelines and next steps.",
-  "opening_line": "Hi, I submitted a claim about two weeks ago and I haven't heard back. Could you tell me what the status is and when I can expect a decision?",
+  "opening_line": "Hi, good morning. I submitted a claim about two weeks ago and just wanted to check in on it. Could you tell me what the status is and when I might expect a decision?",
   "initial_emotional_state": {
     "frustration": 0.4,
     "trust": 0.5,

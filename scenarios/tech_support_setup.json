@@ -2,7 +2,7 @@
   "name": "Tech Support Setup Help",
   "context": "Customer bought a new device or signed up for a service and needs help setting it up. They're stuck on a step and can't get it to work. Not angry—just confused and need clear guidance.",
   "customer_profile": "Frustrated with the product, not necessarily with the agent. May not be very tech-savvy. Needs step-by-step instructions and patience.",
-  "opening_line": "I just got the router you sent and I'm trying to set it up. The app says it can't find the device. I've followed the booklet—what am I doing wrong?",
+  "opening_line": "Hi, good afternoon. I just received the router you sent and was trying to set it up a little while ago. The app keeps saying it can't find the device, even though I've followed the booklet. Can you walk me through what I might be doing wrong?",
   "initial_emotional_state": {
     "frustration": 0.5,
     "trust": 0.5,
